@@ -1,38 +1,87 @@
-.App {
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+}
+
+.navbar {
+  background-color: #1f1f1f;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.navbar h2 {
+  margin: 0;
+}
+
+.movie-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 30px;
+}
+
+.movie-card {
+  width: 270px;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 15px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.movie-card img {
+  width: 220px;
+  height: 300px;
+  border-radius: 8px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.movie-card h3 {
+  color: darkblue;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.movie-card p {
+  font-size: 14px;
+  text-align: left;
+}
+
+.movie-card a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
   color: white;
+  background-color: green;
+  padding: 8px 15px;
+  border-radius: 5px;
 }
 
-.App-link {
-  color: #61dafb;
+.footer {
+  background-color: #222;
+  color: white;
+  padding: 25px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.footer h2 {
+  text-align: center;
+}
+
+.feedback {
+  background-color: white;
+  color: black;
+  border-left: 5px solid green;
+  padding: 10px;
+  margin: 12px auto;
+  width: 80%;
+  border-radius: 5px;
+}
+
+.feedback h4 {
+  margin: 0;
+  color: darkgreen;
+}
+
+.feedback p {
+  margin-top: 5px;
 }
